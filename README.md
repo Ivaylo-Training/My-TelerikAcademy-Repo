@@ -6,7 +6,7 @@ The project is designed for a **12–15 minute live demo**, with clear separatio
 
 ---
 
-## 🧭 High-Level Overview (1–2 min)
+##  High-Level Overview (1–2 min)
 
 **Flow:**
 
@@ -46,7 +46,7 @@ Git push → CI (Security + Quality) → Docker Build → Image Scan → GitOps 
 
 ---
 
-## 🧩 Topics Covered (Exam Mapping)
+##  Topics Covered 
 
 ### 1️⃣ Phases of SDLC
 
@@ -230,7 +230,7 @@ Git push → CI (Security + Quality) → Docker Build → Image Scan → GitOps 
 
 ---
 
-## 🎯 Demo Flow (12–15 minutes)
+##  Demo Flow (12–15 minutes)
 
 1. **Show GitHub repo & pipeline YAML**
 2. **Trigger pipeline (push/commit)**
@@ -243,7 +243,7 @@ Git push → CI (Security + Quality) → Docker Build → Image Scan → GitOps 
 
 ---
 
-## 🔮 Future Improvements
+##  Future Improvements
 
 * Helm charts instead of raw manifests
 * Canary deployments
@@ -253,16 +253,11 @@ Git push → CI (Security + Quality) → Docker Build → Image Scan → GitOps 
 
 ---
 
-## 🏁 Summary (Final Exam Sentence)
+##  Summary 
 
 > This project demonstrates a complete automated software delivery process using CI/CD, GitOps, Kubernetes, security scanning, and observability, fully implemented as code.
 
 ---
 
-✅ **Covers more than 10 required topics**
-✅ **Includes a clear deep dive (GitOps)**
-✅ **Optimized for live demo**
 
----
 
-Happy reviewing 🚀
